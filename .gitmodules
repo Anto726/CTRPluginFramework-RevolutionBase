@@ -1,6 +1,6 @@
 [submodule "vendor/glaze"]
 	path = vendor/glaze
-	url = https://github.com/Anto726/glaze
+	url = https://github.com/stephenberry/glaze
 [submodule "vendor/magic_enum"]
 	path = vendor/magic_enum
 	url = https://github.com/Neargye/magic_enum

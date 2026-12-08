@@ -49,8 +49,7 @@ namespace base
                         auto options = std::vector<std::string>();
                         magic_enum::enum_for_each<FriendNotificationTypes>([&](auto const e)
                         {
-                            auto constexpr type = static_cast<FriendNotificationTypes>(e);
-                            options.push_back(std::format("{} ({})", magic_enum::enum_name(type), menu::toggle_name(friends.events.contains(type))));
+                            options.push_back(std::format("{} ({})", magic_enum::enum_name(e()), menu::toggle_name(friends.events.contains(e()))));
                         });
                         keyboard.Populate(options);
 
